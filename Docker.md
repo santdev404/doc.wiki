@@ -82,3 +82,8 @@ docker run -it --rm busybox:latest
 ```
 docker rmi <image id from running the above command>
 ```
+
+## Stop container, to stop a container with the ID "7f709c367949" after docker ps:
+```
+docker stop 7f709c367949
+```

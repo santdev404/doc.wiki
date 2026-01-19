@@ -77,3 +77,13 @@ sudo service mysql restart
 ```
 sudo service mysql status
 ```
+
+##  Detiene y borra contenedores, redes e IMÁGENES asociadas
+```
+docker compose down --rmi all --volumes
+```
+
+##  Levanta todo limpio
+```
+docker compose up -d
+```
